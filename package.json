@@ -1,0 +1,13 @@
+{
+  "name": "messenger",
+  "productName": "Messenger",
+  "version": "1.0.0",
+  "main": "main.js",
+  "devDependencies": { "electron": "37.2.0", "electron-builder": "26.0.12" },
+  "build": {
+    "appId": "local.messenger",
+    "files": ["main.js", "index.html"],
+    "win": { "target": "portable", "signAndEditExecutable": false },
+    "portable": { "artifactName": "Messenger.exe" }
+  }
+}
